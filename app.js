@@ -1,4 +1,4 @@
-import mailQuizData from './mailQuizData.js';
+import mailQuizData from './client/mailQuizData.js';
 
 const socket = io();
 
